@@ -10,6 +10,21 @@ A CLI-based cloud file storage manager built using AWS S3 and Boto3.
 - Structured logging
 - Docker container support
 
+## 🏗 Architecture Overview
+   - User interacts with the CLI application
+   - Python application processes the request
+   - Boto3 SDK sends API requests to AWS
+   - IAM authenticates using configured access keys
+   - Amazon S3 performs object operations (upload, download, delete, list)
+   - Application logs operations locally
+
+## 🐳 Docker Execution Flow
+   - A lightweight Python base image is pulled.
+   - Project dependencies (boto3) are installed.
+   - Application source code is copied into the image.
+   - A reusable Docker image is created.
+
+
 ## 🛠 Tech Stack
 - Python
 - Boto3 (AWS SDK for Python)
