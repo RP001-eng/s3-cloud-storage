@@ -38,7 +38,3 @@ docker run -it -v ~/.aws:/root/.aws s3-cloud-storage
 
 ## 🔐 Security
 Uses IAM-based authentication. AWS credentials are not stored in the repository.
-
-
-
-https://miro.medium.com/0%2ANTsjnil5-BOvNH9T.png<img width="1024" height="577" alt="image" src="https://github.com/user-attachments/assets/14d32d92-dd27-4421-a8f8-9c9e8f7d88d8" />
