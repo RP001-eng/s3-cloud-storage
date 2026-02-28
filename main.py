@@ -6,7 +6,7 @@ from botocore.exceptions import ClientError
 # ==============================
 # CONFIGURATION
 # ==============================
-bucket_name = "demo-prac-2026" # 🔥 CHANGE THIS
+bucket_name = "your-bucket-name" # 🔥 CHANGE THIS
 
 # Create S3 client
 s3 = boto3.client('s3')
